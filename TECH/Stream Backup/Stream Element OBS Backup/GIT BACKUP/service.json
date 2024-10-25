@@ -1,7 +1,7 @@
 {
     "settings": {
         "bwtest": false,
-        "key": "live_357xxxxx_rzjExxxxxxxxOk1s_EXEMPLE-CLE-FAUSSE-ET-MASQUEE-POUR-LA-FORMATION",
+        "key": "live_KEY NC",
         "server": "rtmp://mrs.contribute.live-video.net/app",
         "service": "Twitch"
     },
